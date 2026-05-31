@@ -14,7 +14,7 @@
 **Objective:**  
 To identify and interpret differentially expressed genes (DEGs) between two experimental conditions using a public transcriptomic dataset. This study demonstrates the end-to-end pipeline of RNA-seq data analysis.
 
----
+
 
 ## 2. Differential Expression Summary
 
